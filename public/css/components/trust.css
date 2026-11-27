@@ -1,0 +1,43 @@
+.trust-strip {
+    margin-top: 43px;
+    padding: 20px 28px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #ecebf0;
+    border-radius: 12px;
+    background: #fff;
+}
+.trust-strip > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.trust-strip > div + div {
+    border-left: 1px solid #efedf3;
+}
+.trust-icon {
+    width: 33px;
+    height: 33px;
+    flex: 0 0 33px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    color: #6a5ee4;
+    background: #f0eeff;
+    font-size: 9px;
+    font-weight: 750;
+}
+.trust-strip > div > span:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.trust-strip strong {
+    color: #33323f;
+    font-size: 10px;
+}
+.trust-strip small {
+    color: #9695a1;
+    font-size: 9px;
+}

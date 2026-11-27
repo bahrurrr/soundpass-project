@@ -1,0 +1,226 @@
+.content-card {
+    padding: 22px 23px;
+    border: 1px solid #e8e7ed;
+    border-radius: 13px;
+    background: #fff;
+}
+.card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.card-heading h2 {
+    margin: 7px 0 0;
+    color: #252430;
+    font-size: 18px;
+    letter-spacing: -0.45px;
+}
+.card-heading .eyebrow {
+    font-size: 8px;
+}
+.limit-pill {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 9px;
+    border: 1px solid #e9e6ff;
+    border-radius: 7px;
+    color: #6458d9;
+    background: #f7f6ff;
+    font-size: 9px;
+    font-weight: 650;
+}
+.tier-list {
+    margin-top: 18px;
+}
+.tier-row {
+    min-height: 70px;
+    display: grid;
+    grid-template-columns: 38px minmax(110px, 1fr) auto auto;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #f0eff3;
+}
+.tier-icon {
+    width: 34px;
+    height: 34px;
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 auto;
+    border-radius: 10px;
+    color: #6659de;
+    background: #f0eeff;
+}
+.tier-icon-1 {
+    color: #b37e38;
+    background: #fff4e5;
+}
+.tier-icon-2 {
+    color: #527795;
+    background: #eaf2f7;
+}
+.tier-name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.tier-name strong {
+    color: #33323e;
+    font-size: 12px;
+}
+.tier-name span {
+    color: #9998a3;
+    font-size: 9px;
+}
+.tier-price {
+    color: #363541;
+    white-space: nowrap;
+    font-size: 11px;
+}
+.stepper {
+    height: 31px;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #e9e8ed;
+    border-radius: 7px;
+    background: #fff;
+}
+.stepper button {
+    width: 31px;
+    height: 29px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #6659dd;
+    cursor: pointer;
+}
+.stepper button:hover:not(:disabled) {
+    background: #f4f2ff;
+}
+.stepper button:disabled {
+    color: #c8c7cf;
+}
+.stepper > span {
+    min-width: 22px;
+    color: #31303b;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+.limit-notice {
+    margin-top: 11px;
+    padding: 10px 11px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #e6e2ff;
+    border-radius: 8px;
+    background: #f7f6ff;
+    color: #6258c6;
+    font-size: 10px;
+}
+.limit-notice-icon {
+    width: 20px;
+    height: 20px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #7064e3;
+}
+.payment-shield {
+    color: #9d98c7;
+}
+.payment-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+    margin-top: 18px;
+}
+.payment-option {
+    min-height: 67px;
+    position: relative;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #e9e8ed;
+    border-radius: 9px;
+    cursor: pointer;
+    transition:
+        border-color 0.15s,
+        background 0.15s;
+}
+.payment-option:hover {
+    border-color: #c9c3f6;
+}
+.payment-option.payment-selected {
+    border-color: #8278e9;
+    background: #faf9ff;
+    box-shadow: 0 0 0 1px #8278e9;
+}
+.payment-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.payment-mark {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #eeedf3;
+    border-radius: 7px;
+    background: white;
+    color: #4b4a57;
+    font-size: 9px;
+    font-weight: 800;
+}
+.payment-option:nth-child(1) .payment-mark {
+    color: #4b789c;
+}
+.payment-option:nth-child(2) .payment-mark {
+    color: #7263d3;
+}
+.payment-option:nth-child(3) .payment-mark {
+    color: #329878;
+}
+.payment-copy {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.payment-copy strong {
+    color: #42414c;
+    font-size: 9px;
+    white-space: nowrap;
+}
+.payment-copy small {
+    overflow: hidden;
+    color: #9a99a4;
+    font-size: 8px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.radio-custom {
+    width: 13px;
+    height: 13px;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: 1px solid #d7d5df;
+    border-radius: 50%;
+    background: white;
+}
+.payment-selected .radio-custom {
+    border: 4px solid #6a5ee1;
+}
+.payment-option:focus-within {
+    outline: 3px solid #a8a0ff;
+    outline-offset: 3px;
+}

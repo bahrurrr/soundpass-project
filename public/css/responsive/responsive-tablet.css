@@ -1,0 +1,93 @@
+.hero-shell {
+    margin-top: 24px;
+}
+
+@media (max-width: 900px) {
+    .main-nav {
+        margin-left: 45px;
+        gap: 24px;
+    }
+    .hero-shell,
+    .catalog-section,
+    .trust-strip,
+    .site-footer,
+    .page-width {
+        width: calc(100% - 40px);
+    }
+    .hero-shell {
+        height: 390px;
+    }
+    .hero-content {
+        padding: 57px 0 0 45px;
+    }
+    .hero-content h1 {
+        font-size: 43px;
+    }
+    .concert-grid {
+        gap: 12px;
+    }
+    .poster-art {
+        height: 175px;
+    }
+    .poster-wordmark {
+        top: 49px;
+        font-size: 29px;
+    }
+    .art-afterglow .poster-wordmark {
+        font-size: 27px;
+    }
+    .concert-card-body {
+        padding: 14px 13px 12px;
+    }
+    .concert-title-button h3 {
+        font-size: 15px;
+    }
+    .concert-details {
+        font-size: 8px;
+    }
+    .button-small {
+        padding: 0 8px;
+    }
+    .detail-layout {
+        grid-template-columns: minmax(0, 1fr) 290px;
+        gap: 15px;
+    }
+    .summary-card {
+        padding: 18px;
+    }
+    .detail-event-card {
+        grid-template-columns: 175px minmax(0, 1fr);
+    }
+    .detail-event-info {
+        padding: 18px;
+    }
+    .detail-meta-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .tier-row {
+        grid-template-columns: 34px minmax(95px, 1fr) auto auto;
+        gap: 8px;
+    }
+    .tier-price {
+        font-size: 10px;
+    }
+    .payment-options {
+        grid-template-columns: 1fr;
+    }
+    .payment-option {
+        min-height: 51px;
+    }
+    .payment-copy {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 7px;
+    }
+    .auth-page {
+        gap: 15px;
+    }
+    .auth-promo {
+        padding-right: 29px;
+        padding-left: 29px;
+    }
+}

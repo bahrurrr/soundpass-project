@@ -1,0 +1,145 @@
+.simple-page {
+    min-height: 510px;
+    padding-top: 58px;
+}
+.page-intro-row {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+.page-intro-row h1,
+.admin-heading h1 {
+    margin: 11px 0 5px;
+    font-size: 32px;
+    letter-spacing: -1.3px;
+}
+.page-intro-row h1 > span,
+.admin-heading h1 > span {
+    color: #7165df;
+}
+.page-intro-row p,
+.admin-heading p {
+    margin: 0;
+    color: #858491;
+    font-size: 11px;
+}
+.ticket-total-pill {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 12px;
+    border: 1px solid #e8e6f1;
+    border-radius: 8px;
+    color: #6c61d4;
+    background: #fff;
+    font-size: 10px;
+    font-weight: 650;
+}
+.orders-list {
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.order-list-card {
+    min-height: 146px;
+    padding: 13px;
+    display: grid;
+    grid-template-columns: 135px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 19px;
+    border: 1px solid #e8e7ed;
+    border-radius: 12px;
+    background: #fff;
+}
+.order-mini-art {
+    min-height: 119px;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 8px;
+    color: #fff;
+}
+.order-mini-art > span {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 0.92;
+    letter-spacing: -0.7px;
+    text-align: center;
+}
+.order-list-info {
+    min-width: 0;
+}
+.order-list-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+.order-list-meta > small {
+    color: #a1a0aa;
+    font-size: 9px;
+}
+.order-list-info h2 {
+    margin: 10px 0 4px;
+    color: #302f3b;
+    font-size: 16px;
+    letter-spacing: -0.4px;
+}
+.order-list-info > p {
+    margin: 0;
+    overflow: hidden;
+    color: #8b8a96;
+    font-size: 10px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.order-list-detail {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    color: #787783;
+    font-size: 9px;
+}
+.order-list-detail span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.order-list-detail svg {
+    color: #9189cf;
+}
+.order-list-total {
+    min-width: 138px;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    border-left: 1px solid #efedf3;
+}
+.order-list-total small {
+    color: #9998a3;
+    font-size: 9px;
+}
+.order-list-total > strong {
+    color: #2f2e3a;
+    font-size: 15px;
+}
+.order-list-total .button-outline {
+    margin-top: 3px;
+}
+.empty-orders {
+    margin-top: 24px;
+}
+
+.order-page {
+    min-height: 520px;
+    padding-top: 25px;
+}

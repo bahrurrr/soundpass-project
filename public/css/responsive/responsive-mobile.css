@@ -1,0 +1,916 @@
+@media (max-width: 680px) {
+    body {
+        padding-bottom: 66px;
+    }
+    .site-header {
+        height: 64px;
+    }
+    .header-inner {
+        padding: 0 17px;
+    }
+    .brand-name {
+        font-size: 19px;
+    }
+    .brand-symbol {
+        width: 25px;
+        height: 25px;
+    }
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 63px;
+        right: 0;
+        left: 0;
+        height: auto;
+        margin: 0;
+        padding: 9px 18px;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        border-bottom: 1px solid #e9e8ed;
+        background: white;
+        box-shadow: 0 12px 20px rgba(32, 30, 56, 0.08);
+    }
+    .main-nav.nav-open {
+        display: flex;
+    }
+    .nav-item {
+        height: 43px;
+        text-align: left;
+    }
+    .nav-active::after {
+        top: 10px;
+        right: auto;
+        bottom: 10px;
+        left: -18px;
+        width: 3px;
+        height: auto;
+        border-radius: 0 4px 4px 0;
+    }
+    .header-actions {
+        margin-left: auto;
+        gap: 8px;
+    }
+    .user-profile {
+        gap: 6px;
+    }
+    .user-avatar {
+        width: 31px;
+        height: 31px;
+        flex-basis: 31px;
+        border-radius: 10px;
+    }
+    .user-copy {
+        display: none;
+    }
+    .user-profile > svg {
+        display: none;
+    }
+    .logout-button {
+        width: 31px;
+        height: 31px;
+    }
+    .login-button {
+        height: 34px;
+        padding: 0 9px;
+        font-size: 9px;
+    }
+    .mobile-menu-button {
+        width: 33px;
+        height: 33px;
+        margin-left: 8px;
+        display: grid;
+        place-items: center;
+        border: 1px solid #ecebf1;
+        border-radius: 9px;
+        background: #fff;
+        color: #5a5767;
+    }
+    .hero-shell,
+    .catalog-section,
+    .trust-strip,
+    .site-footer,
+    .page-width {
+        width: calc(100% - 32px);
+    }
+    .hero-shell {
+        height: 410px;
+        margin-top: 15px;
+        border-radius: 13px;
+    }
+    .hero-photo {
+        background-position: 60% center;
+    }
+    .hero-gradient {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(18, 17, 34, 0.92),
+                rgba(27, 20, 52, 0.74) 68%,
+                rgba(20, 15, 36, 0.32)
+            ),
+            linear-gradient(0deg, rgba(21, 17, 37, 0.25), transparent 55%);
+    }
+    .hero-content {
+        padding: 52px 22px 0;
+    }
+    .hero-content h1 {
+        margin-top: 17px;
+        font-size: clamp(34px, 9vw, 43px);
+        letter-spacing: -1.9px;
+    }
+    .hero-content > p {
+        max-width: 310px;
+        font-size: 11px;
+    }
+    .hero-search {
+        height: 52px;
+        margin-top: 25px;
+        gap: 8px;
+        padding-left: 12px;
+    }
+    .hero-search input {
+        font-size: 10px;
+    }
+    .hero-search button {
+        height: 40px;
+        padding: 0 12px;
+        font-size: 9px;
+    }
+    .hero-stamp {
+        top: auto;
+        right: 20px;
+        bottom: 37px;
+        width: 55px;
+        height: 55px;
+    }
+    .hero-stamp strong {
+        font-size: 16px;
+    }
+    .hero-footnote {
+        font-size: 9px;
+    }
+    .hero-edge {
+        right: 17px;
+        bottom: 14px;
+        left: 17px;
+        font-size: 7px;
+    }
+    .catalog-section {
+        padding-top: 40px;
+    }
+    .section-topline {
+        align-items: end;
+    }
+    .section-topline h2 {
+        max-width: 280px;
+        font-size: 24px;
+        line-height: 1.15;
+    }
+    .section-subtitle {
+        font-size: 10px;
+    }
+    .text-link {
+        flex: 0 0 auto;
+        font-size: 9px;
+    }
+    .filter-row {
+        min-height: 53px;
+        margin-top: 13px;
+        gap: 3px;
+    }
+    .filter-chip {
+        padding: 7px 10px;
+        font-size: 9px;
+    }
+    .event-count {
+        font-size: 8px;
+    }
+    .concert-grid {
+        padding-top: 15px;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .concert-card {
+        display: grid;
+        grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+        min-height: 185px;
+    }
+    .poster-art {
+        height: 100%;
+        min-height: 185px;
+        padding: 14px;
+    }
+    .poster-wordmark {
+        top: 54px;
+        left: 14px;
+        font-size: 28px;
+    }
+    .art-afterglow .poster-wordmark {
+        font-size: 25px;
+    }
+    .poster-no {
+        font-size: 6px;
+        letter-spacing: 1px;
+    }
+    .poster-lineup {
+        left: 14px;
+        right: 10px;
+        bottom: 29px;
+        font-size: 7px;
+        line-height: 1.35;
+    }
+    .poster-date {
+        right: 13px;
+        bottom: 12px;
+        font-size: 6px;
+    }
+    .concert-card-body {
+        min-width: 0;
+        padding: 11px 10px 10px;
+        display: flex;
+        flex-direction: column;
+    }
+    .status-badge {
+        padding: 4px 6px;
+        font-size: 7px;
+    }
+    .genre-label {
+        font-size: 6px;
+        letter-spacing: 0.45px;
+    }
+    .concert-title-button {
+        margin-top: 10px;
+    }
+    .concert-title-button h3 {
+        font-size: 13px;
+    }
+    .concert-title-button svg {
+        width: 14px;
+    }
+    .concert-lineup {
+        margin: 4px 0 7px;
+        font-size: 8px;
+    }
+    .concert-details {
+        margin-top: auto;
+        padding: 8px 0;
+        gap: 6px;
+        font-size: 7px;
+    }
+    .concert-details svg {
+        width: 12px;
+        height: 12px;
+    }
+    .concert-card-footer {
+        padding-top: 8px;
+        align-items: center;
+    }
+    .price-caption {
+        font-size: 7px;
+    }
+    .concert-card-footer > div > strong {
+        font-size: 10px;
+    }
+    .concert-card-footer .button-small {
+        min-height: 28px;
+        padding: 0 7px;
+        gap: 4px;
+        font-size: 8px;
+    }
+    .concert-card-footer .button-small svg {
+        width: 12px;
+    }
+    .trust-strip {
+        margin-top: 27px;
+        padding: 13px 10px;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .trust-strip > div {
+        justify-content: flex-start;
+    }
+    .trust-strip > div + div {
+        padding-top: 11px;
+        border-top: 1px solid #efedf3;
+        border-left: 0;
+    }
+    .trust-icon {
+        width: 29px;
+        height: 29px;
+        flex-basis: 29px;
+    }
+    .site-footer {
+        margin-top: 29px;
+        padding-top: 20px;
+    }
+    .footer-main {
+        gap: 11px;
+        flex-wrap: wrap;
+    }
+    .footer-main > p {
+        padding-left: 12px;
+        font-size: 8px;
+    }
+    .footer-social {
+        display: none;
+    }
+    .footer-bottom {
+        gap: 12px;
+        font-size: 6px;
+        letter-spacing: 0.3px;
+    }
+    .footer-bottom > span:last-child {
+        text-align: right;
+    }
+    .mobile-bottom-bar {
+        height: 62px;
+        position: fixed;
+        z-index: 20;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        padding: 5px 18px max(5px, env(safe-area-inset-bottom));
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        border-top: 1px solid #e9e8ed;
+        background: rgba(255, 255, 255, 0.97);
+        box-shadow: 0 -5px 18px rgba(25, 22, 48, 0.04);
+    }
+    .mobile-bottom-bar button {
+        height: 48px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        border: 0;
+        background: transparent;
+        color: #9997a3;
+        font-size: 8px;
+    }
+    .mobile-bottom-bar button.mobile-nav-active {
+        color: #5f53d6;
+        font-weight: 700;
+    }
+    .mobile-admin-icon {
+        width: 17px;
+        height: 17px;
+        display: grid;
+        place-items: center;
+        border: 1.5px solid currentColor;
+        border-radius: 5px;
+        font-size: 9px;
+        font-weight: 800;
+    }
+    .detail-page {
+        padding-top: 15px;
+    }
+    .detail-layout {
+        margin-top: 11px;
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+    .detail-main-column {
+        gap: 13px;
+    }
+    .detail-event-card {
+        grid-template-columns: 105px minmax(0, 1fr);
+    }
+    .detail-art {
+        min-height: 224px;
+        padding: 11px;
+    }
+    .detail-art-label {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 2px;
+        font-size: 6px;
+    }
+    .detail-art-label i {
+        margin: 0;
+        font-size: 5px;
+    }
+    .detail-art-title {
+        font-size: 20px;
+        letter-spacing: -0.8px;
+    }
+    .detail-art-foot {
+        font-size: 5px;
+        letter-spacing: 1px;
+    }
+    .detail-event-info {
+        padding: 13px 12px;
+    }
+    .detail-event-info h1 {
+        margin: 9px 0 4px;
+        font-size: 18px;
+        line-height: 1.1;
+    }
+    .detail-lineup {
+        font-size: 8px;
+        line-height: 1.45;
+    }
+    .detail-meta-grid {
+        margin: 11px 0 9px;
+        padding: 9px 0;
+        gap: 8px;
+    }
+    .detail-meta-grid > span {
+        gap: 6px;
+    }
+    .detail-meta-grid > span > svg {
+        width: 14px;
+        height: 14px;
+    }
+    .detail-meta-grid small {
+        font-size: 6px;
+    }
+    .detail-meta-grid strong {
+        font-size: 7px;
+    }
+    .detail-description {
+        font-size: 8px;
+        line-height: 1.5;
+    }
+    .content-card {
+        padding: 17px 14px;
+    }
+    .card-heading h2 {
+        font-size: 16px;
+    }
+    .limit-pill {
+        padding: 6px;
+        font-size: 8px;
+    }
+    .tier-row {
+        min-height: 68px;
+        grid-template-columns: 31px minmax(72px, 1fr) auto;
+        gap: 7px;
+    }
+    .tier-row .tier-icon {
+        width: 29px;
+        height: 29px;
+    }
+    .tier-row .tier-icon svg {
+        width: 16px;
+        height: 16px;
+    }
+    .tier-name strong {
+        font-size: 10px;
+    }
+    .tier-name span {
+        font-size: 7px;
+    }
+    .tier-price {
+        grid-column: 3;
+        grid-row: 1;
+        align-self: start;
+        padding-top: 11px;
+        font-size: 9px;
+    }
+    .stepper {
+        grid-column: 3;
+        grid-row: 1;
+        align-self: end;
+        margin-bottom: 9px;
+        height: 26px;
+    }
+    .stepper button {
+        width: 27px;
+        height: 24px;
+    }
+    .stepper button svg {
+        width: 12px;
+        height: 12px;
+    }
+    .stepper > span {
+        min-width: 18px;
+        font-size: 9px;
+    }
+    .payment-options {
+        margin-top: 14px;
+    }
+    .payment-option {
+        min-height: 48px;
+        padding: 8px;
+    }
+    .payment-copy {
+        flex-direction: column;
+        gap: 3px;
+    }
+    .summary-card {
+        position: static;
+        padding: 17px;
+    }
+    .summary-card h2 {
+        margin-top: 13px;
+        font-size: 19px;
+    }
+    .summary-event {
+        margin-top: 13px;
+    }
+    .summary-lines {
+        min-height: 49px;
+    }
+    .summary-total {
+        padding: 12px 0;
+    }
+    .summary-total strong {
+        font-size: 20px;
+    }
+    .simple-page {
+        min-height: calc(100vh - 140px);
+        padding-top: 36px;
+    }
+    .page-intro-row {
+        align-items: flex-start;
+    }
+    .page-intro-row h1 {
+        font-size: 28px;
+    }
+    .page-intro-row p {
+        max-width: 230px;
+        font-size: 9px;
+        line-height: 1.6;
+    }
+    .ticket-total-pill {
+        padding: 7px 8px;
+        gap: 5px;
+        font-size: 8px;
+    }
+    .order-list-card {
+        padding: 10px;
+        grid-template-columns: 82px minmax(0, 1fr);
+        align-items: start;
+        gap: 11px;
+    }
+    .order-mini-art {
+        min-height: 104px;
+    }
+    .order-mini-art > span {
+        font-size: 13px;
+    }
+    .order-list-meta {
+        gap: 5px;
+    }
+    .order-list-meta > small {
+        font-size: 7px;
+    }
+    .order-list-info h2 {
+        margin-top: 7px;
+        font-size: 12px;
+    }
+    .order-list-info > p {
+        font-size: 8px;
+    }
+    .order-list-detail {
+        margin-top: 9px;
+        gap: 8px;
+        font-size: 7px;
+    }
+    .order-list-detail svg {
+        width: 12px;
+    }
+    .order-list-total {
+        grid-column: 2;
+        min-width: 0;
+        width: 100%;
+        padding: 8px 0 0;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-items: center;
+        gap: 3px 8px;
+        border-top: 1px solid #efedf3;
+        border-left: 0;
+    }
+    .order-list-total small {
+        font-size: 8px;
+    }
+    .order-list-total > strong {
+        justify-self: end;
+        font-size: 11px;
+    }
+    .order-list-total .button-outline {
+        grid-column: 1 / -1;
+        justify-self: start;
+        margin-top: 4px;
+    }
+    .order-page {
+        padding-top: 15px;
+    }
+    .order-page-heading {
+        margin-top: 12px;
+        align-items: center;
+    }
+    .order-page-heading h1 {
+        font-size: 21px;
+    }
+    .digital-ticket-top {
+        height: 56px;
+        padding: 0 13px;
+    }
+    .ticket-brand > strong {
+        font-size: 13px;
+    }
+    .booking-code strong {
+        font-size: 8px;
+    }
+    .booking-code small {
+        font-size: 6px;
+    }
+    .digital-ticket-concert {
+        min-height: 170px;
+        padding: 15px 13px;
+        grid-template-columns: 95px minmax(0, 1fr);
+        gap: 13px;
+    }
+    .ticket-cover-art {
+        min-height: 128px;
+    }
+    .ticket-cover-art > span {
+        font-size: 15px;
+    }
+    .digital-ticket-title h2 {
+        margin-top: 9px;
+        font-size: 18px;
+    }
+    .digital-ticket-title > p {
+        font-size: 8px;
+        line-height: 1.4;
+    }
+    .ticket-event-meta {
+        margin-top: 13px;
+        flex-direction: column;
+        gap: 5px;
+    }
+    .ticket-event-meta > span {
+        font-size: 7px;
+        line-height: 1.55;
+    }
+    .ticket-event-meta > span > svg {
+        width: 12px;
+        height: 12px;
+    }
+    .ticket-event-meta small {
+        font-size: 7px;
+    }
+    .ticket-perforation {
+        margin: 0 13px;
+    }
+    .digital-ticket-bottom {
+        padding: 16px 13px;
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+    .ticket-data-grid {
+        padding-bottom: 13px;
+        gap: 12px;
+    }
+    .ticket-data-grid small {
+        font-size: 6px;
+    }
+    .ticket-data-grid strong {
+        font-size: 8px;
+    }
+    .order-table-head,
+    .order-table-row {
+        grid-template-columns: minmax(0, 1fr) 49px 91px;
+        gap: 5px;
+    }
+    .order-table-head {
+        font-size: 6px;
+    }
+    .order-table-row {
+        font-size: 8px;
+    }
+    .order-final-total strong {
+        font-size: 15px;
+    }
+    .ticket-qr-block {
+        display: none;
+    }
+    .order-actions {
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+    .order-actions .button-primary,
+    .order-actions .button-outline {
+        min-height: 36px;
+        padding: 0 10px;
+        font-size: 9px;
+    }
+    .order-actions .text-button {
+        margin-left: 0;
+    }
+    .ticket-help {
+        align-items: flex-start;
+        font-size: 8px;
+        line-height: 1.55;
+    }
+    .admin-page {
+        padding-top: 34px;
+    }
+    .admin-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .admin-heading h1 {
+        font-size: 23px;
+    }
+    .admin-heading p {
+        max-width: 230px;
+        font-size: 9px;
+        line-height: 1.5;
+    }
+    .admin-add-button {
+        min-height: 34px;
+        padding: 0 9px;
+        gap: 5px;
+        font-size: 8px;
+        white-space: nowrap;
+    }
+    .admin-add-button svg {
+        width: 14px;
+    }
+    .stat-grid {
+        margin-top: 18px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+    .stat-card {
+        min-height: 111px;
+        padding: 11px;
+    }
+    .stat-icon {
+        top: 10px;
+        right: 10px;
+        width: 26px;
+        height: 26px;
+    }
+    .stat-icon svg {
+        width: 15px;
+    }
+    .stat-label {
+        font-size: 8px;
+    }
+    .stat-value {
+        margin-top: 17px;
+        font-size: 22px;
+    }
+    .stat-card:nth-child(3) .stat-value {
+        font-size: 15px;
+    }
+    .stat-delta {
+        font-size: 7px;
+    }
+    .admin-table-card {
+        margin-top: 15px;
+    }
+    .admin-table-header {
+        min-height: 59px;
+        padding: 12px;
+    }
+    .admin-table-header h2 {
+        font-size: 14px;
+    }
+    .admin-toolbar {
+        min-height: 46px;
+        padding: 0 12px;
+        gap: 8px;
+    }
+    .admin-tabs {
+        gap: 13px;
+    }
+    .admin-tab {
+        font-size: 8px;
+        white-space: nowrap;
+    }
+    .admin-search input {
+        width: 100px;
+        height: 27px;
+        padding: 0 7px;
+        font-size: 8px;
+    }
+    .data-table {
+        min-width: 680px;
+    }
+    .data-table td,
+    .data-table th {
+        padding: 8px 9px;
+    }
+    .data-table td:first-child,
+    .data-table th:first-child {
+        padding-left: 12px;
+    }
+    .data-table td:last-child,
+    .data-table th:last-child {
+        padding-right: 12px;
+    }
+    .table-footer {
+        padding: 0 11px;
+        font-size: 7px;
+    }
+    .admin-note {
+        font-size: 8px;
+    }
+    .auth-page {
+        width: 100%;
+        min-height: calc(100vh - 64px);
+        padding: 0 16px 25px;
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .auth-back {
+        top: 76px;
+        left: 19px;
+        color: #6e6b7a;
+    }
+    .auth-back:hover {
+        color: #5e53d6;
+    }
+    .auth-decoration {
+        display: none;
+    }
+    .auth-form-wrap {
+        min-height: calc(100vh - 105px);
+        align-items: flex-start;
+        padding-top: 75px;
+    }
+    .auth-card {
+        max-width: 420px;
+        padding: 20px 6px 30px;
+    }
+    .auth-logo {
+        margin-bottom: 30px;
+    }
+    .auth-card > h2 {
+        font-size: 24px;
+    }
+}
+.modal-backdrop {
+    position: fixed;
+    z-index: 50;
+    inset: 0;
+    padding: 20px;
+    display: grid;
+    place-items: center;
+    background: rgba(24, 22, 38, 0.5);
+    backdrop-filter: blur(3px);
+}
+.edit-modal {
+    width: min(100%, 430px);
+    padding: 23px;
+    border: 1px solid #eceaf2;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 22px 70px rgba(20, 18, 40, 0.2);
+}
+.edit-modal-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.edit-modal-heading h2 {
+    margin: 6px 0 0;
+    color: #292834;
+    font-size: 20px;
+    letter-spacing: -0.6px;
+}
+.edit-form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.edit-form > label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #555460;
+    font-size: 10px;
+    font-weight: 650;
+}
+.edit-form input {
+    width: 100%;
+    height: 39px;
+    padding: 0 11px;
+    border: 1px solid #e5e4eb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #353440;
+    font-size: 11px;
+}
+.edit-form input:focus {
+    border-color: #a8a0ee;
+    box-shadow: 0 0 0 3px rgba(110, 100, 222, 0.1);
+}
+.edit-modal-actions {
+    margin-top: 7px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+

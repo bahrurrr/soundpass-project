@@ -1,0 +1,85 @@
+/* Laravel Form, Alert & Pagination Helpers */
+.sp-alert {
+    max-width: 1180px;
+    margin: 20px auto 0;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.sp-alert-success {
+    background: #e9f7f0;
+    border: 1px solid #ccebd9;
+    color: #257a52;
+}
+.sp-alert-error {
+    background: #fff0f0;
+    border: 1px solid #f6d5d8;
+    color: #b54550;
+}
+.sp-alert ul {
+    margin: 0;
+    padding-left: 18px;
+}
+.sp-input,
+.sp-select,
+.sp-textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #e6e5ec;
+    border-radius: 10px;
+    background: #fff;
+    color: #20202b;
+    font-size: 13px;
+}
+.sp-input:focus,
+.sp-select:focus,
+.sp-textarea:focus {
+    border-color: #6558e7;
+    outline: 3px solid rgba(101, 88, 231, 0.14);
+}
+.sp-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #3a384a;
+}
+.sp-pagination {
+    max-width: 1180px;
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: center;
+}
+.sp-pagination nav {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.sp-pagination nav span,
+.sp-pagination nav a {
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid #e6e5ec;
+    background: #fff;
+    font-size: 12px;
+    color: #5b5a68;
+}
+.sp-pagination nav span[aria-current="page"] span {
+    background: #6558e7;
+    color: #fff;
+    border-color: #6558e7;
+}
+.admin-badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: #efedff;
+    color: #5b51d8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}

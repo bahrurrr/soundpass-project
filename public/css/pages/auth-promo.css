@@ -1,0 +1,130 @@
+.auth-page {
+    min-height: calc(100vh - 76px);
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 35px 20px;
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: stretch;
+    gap: 35px;
+}
+
+.auth-back {
+    position: absolute;
+    top: 94px;
+    left: max(calc((100vw - 1050px) / 2 + 20px), 25px);
+    z-index: 2;
+    color: rgba(255, 255, 255, 0.7);
+}
+.auth-back:hover {
+    color: #fff;
+}
+.auth-decoration {
+    min-height: 600px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 17px;
+    color: white;
+    background:
+        radial-gradient(
+            ellipse at 74% 15%,
+            rgba(107, 90, 196, 0.88),
+            transparent 28%
+        ),
+        radial-gradient(
+            ellipse at 18% 87%,
+            rgba(54, 48, 106, 0.9),
+            transparent 36%
+        ),
+        linear-gradient(145deg, #272240, #181725 72%);
+}
+.auth-decoration::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    content: "";
+    background: linear-gradient(0deg, rgba(16, 16, 30, 0.6), transparent 65%);
+}
+.auth-promo {
+    min-height: 600px;
+    padding: 94px 44px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.auth-promo > .brand-symbol {
+    width: 39px;
+    height: 39px;
+    margin-bottom: 104px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(255, 255, 255, 0.13);
+}
+.auth-promo .eyebrow {
+    margin-bottom: 15px;
+}
+.auth-promo h1 {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 550;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+}
+.auth-promo h1 em {
+    color: #c1baff;
+    font-weight: 500;
+}
+.auth-promo p {
+    max-width: 280px;
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 11px;
+    line-height: 1.7;
+}
+.auth-promo-bottom {
+    margin-top: auto;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 8px;
+    letter-spacing: 1.2px;
+}
+.auth-promo-bottom span {
+    margin-left: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
+.auth-orbit {
+    position: absolute;
+    z-index: -1;
+    width: 320px;
+    height: 320px;
+    right: -95px;
+    top: 39px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 19px rgba(255, 255, 255, 0.035),
+        0 0 0 40px rgba(255, 255, 255, 0.025);
+}
+.orbit-two {
+    width: 210px;
+    height: 210px;
+    right: -41px;
+    top: 95px;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+.auth-note {
+    position: absolute;
+    z-index: -1;
+    color: rgba(204, 195, 255, 0.58);
+    font-size: 55px;
+}
+.note-one {
+    right: 56px;
+    top: 310px;
+    transform: rotate(11deg);
+}
+.note-two {
+    right: 95px;
+    top: 358px;
+    font-size: 38px;
+    transform: rotate(-9deg);
+}

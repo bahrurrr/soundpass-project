@@ -79,14 +79,14 @@
                             </td>
                             <td>{{ $order->order_date->format('d M Y') }}</td>
                             <td class="table-price">Rp{{ number_format($order->total_price, 0, ',', '.') }}</td>
-                            <td><span class="status-badge {{ $statusBadge['class'] }}"><span></span>{{ $statusBadge['label'] }}</span></td>
+                            <td><x-ui.status-badge :status="$order->status" :label="$statusBadge['label']" /></td>
                             <td>
                                 <div class="action-cell">
                                     <a href="{{ route('orders.show', $order) }}" class="icon-action" title="Detail E-Tiket">
                                         <i data-lucide="eye" style="width:15px;height:15px;"></i>
                                     </a>
                                     @if($order->status === 'pending')
-                                        <form action="{{ route('orders.confirm-payment', $order) }}" method="POST" style="margin:0;">
+                                        <form action="{{ route('orders.confirm-payment', $order) }}" method="POST" style="margin:0;" onsubmit="return confirm('Konfirmasi pembayaran untuk pesanan ini?')">
                                             @csrf
                                             @method('PUT')
                                             <button type="submit" class="icon-action" title="Verifikasi Bayar" style="color:#298259;">
@@ -95,7 +95,7 @@
                                         </form>
                                     @endif
                                     @if($order->status === 'paid')
-                                        <form action="{{ route('orders.check-in', $order) }}" method="POST" style="margin:0;">
+                                        <form action="{{ route('orders.check-in', $order) }}" method="POST" style="margin:0;" onsubmit="return confirm('Proses check-in tiket ini?')">
                                             @csrf
                                             @method('PUT')
                                             <button type="submit" class="icon-action" title="Proses Check-In" style="color:#5b51d8;">

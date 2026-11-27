@@ -1,0 +1,31 @@
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .site-header,
+    .site-footer,
+    .back-link,
+    .order-page-heading,
+    .order-actions,
+    .ticket-help,
+    .mobile-bottom-bar {
+        display: none !important;
+    }
+
+    .order-page {
+        width: 100%;
+        padding: 0;
+    }
+
+    .digital-ticket {
+        border: 1px solid #ccc;
+        box-shadow: none;
+    }
+
+    .digital-ticket-concert {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}

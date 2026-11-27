@@ -26,7 +26,7 @@
             <span class="eyebrow">BUKTI TRANSAKSI</span>
             <h1>Detail pesanan</h1>
         </div>
-        <span class="status-badge {{ $statusBadge['class'] }}"><span></span>{{ $statusBadge['label'] }}</span>
+        <x-ui.status-badge :status="$order->status" :label="$statusBadge['label']" />
     </div>
 
     <article class="digital-ticket">
@@ -106,7 +106,7 @@
 
     <div class="order-actions">
         @if($order->status === 'pending')
-            <form action="{{ route('orders.confirm-payment', $order) }}" method="POST" style="margin:0;">
+            <form action="{{ route('orders.confirm-payment', $order) }}" method="POST" style="margin:0;" onsubmit="return confirm('Konfirmasi pembayaran untuk pesanan ini?')">
                 @csrf
                 @method('PUT')
                 <button type="submit" class="button-primary">
@@ -123,7 +123,7 @@
         @endif
 
         @if($order->status === 'paid' && in_array(auth()->user()->role, ['admin', 'petugas']))
-            <form action="{{ route('orders.check-in', $order) }}" method="POST" style="margin:0;">
+            <form action="{{ route('orders.check-in', $order) }}" method="POST" style="margin:0;" onsubmit="return confirm('Proses check-in tiket ini?')">
                 @csrf
                 @method('PUT')
                 <button type="submit" class="button-primary">

@@ -32,7 +32,7 @@
                     </div>
                     <div class="detail-event-info">
                         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
-                            <span class="status-badge status-upcoming"><span></span>Tiket tersedia</span>
+                            <x-ui.status-badge status="upcoming" label="Tiket tersedia" />
                             @auth
                                 @if(auth()->user()->role === 'admin')
                                     <a href="{{ route('concerts.edit', $concert) }}" class="button-outline button-small">Edit Konser</a>

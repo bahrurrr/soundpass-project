@@ -1,0 +1,88 @@
+.admin-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+.admin-heading h1 {
+    font-size: 28px;
+}
+.admin-add-button {
+    min-height: 38px;
+}
+.stat-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+.stat-card {
+    min-height: 133px;
+    padding: 15px 17px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid #e9e8ed;
+    border-radius: 11px;
+    background: #fff;
+}
+.stat-icon {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+}
+.stat-icon.lavender {
+    color: #6558d7;
+    background: #f0eeff;
+}
+.stat-icon.blue {
+    color: #5480b2;
+    background: #eaf3fc;
+}
+.stat-icon.green {
+    color: #428a6a;
+    background: #eaf6ef;
+}
+.stat-icon.amber {
+    color: #b8822e;
+    background: #fff5e5;
+}
+.stat-label {
+    margin-top: 4px;
+    color: #898894;
+    font-size: 9px;
+}
+.stat-value {
+    max-width: calc(100% - 5px);
+    margin-top: 19px;
+    overflow: hidden;
+    color: #272631;
+    font-size: clamp(19px, 2vw, 25px);
+    letter-spacing: -0.8px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.stat-card:nth-child(3) .stat-value {
+    font-size: clamp(16px, 1.65vw, 21px);
+}
+.stat-delta {
+    margin-top: 7px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #9998a3;
+    font-size: 8px;
+}
+.stat-delta svg {
+    color: #53a37b;
+}
+.admin-page {
+    min-height: 560px;
+    padding-top: 51px;
+}
+

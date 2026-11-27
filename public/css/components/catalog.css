@@ -1,0 +1,77 @@
+.catalog-section,
+.trust-strip {
+    max-width: 1180px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.catalog-section {
+    padding-top: 58px;
+}
+.section-topline {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+.section-topline h2 {
+    margin: 12px 0 5px;
+    color: #252432;
+    font-size: 28px;
+    font-weight: 650;
+    letter-spacing: -1.15px;
+}
+.section-topline h2 span {
+    color: #77738b;
+    font-weight: 450;
+}
+.section-subtitle {
+    margin: 0;
+    color: #898895;
+    font-size: 12px;
+}
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding-bottom: 3px;
+    color: #6559db;
+    font-size: 11px;
+    font-weight: 700;
+}
+.text-link:hover {
+    color: #4036bb;
+}
+.filter-row {
+    min-height: 59px;
+    margin-top: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #e9e8ed;
+}
+.filter-chip {
+    padding: 7px 14px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    background: transparent;
+    color: #797885;
+    font-size: 10px;
+    cursor: pointer;
+}
+.filter-chip:hover,
+.filter-active {
+    border-color: #dedaff;
+    color: #5b50d5;
+    background: #f0eeff;
+    font-weight: 700;
+}
+.event-count {
+    margin-left: auto;
+    color: #9b9aa5;
+    font-size: 10px;
+}
+.concert-grid {
+    padding: 22px 0 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 19px;
+}

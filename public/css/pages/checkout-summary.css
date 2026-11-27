@@ -1,0 +1,150 @@
+.summary-card {
+    position: sticky;
+    top: 20px;
+    padding: 22px;
+    border: 1px solid #e8e7ed;
+    border-radius: 13px;
+    background: #fff;
+}
+.summary-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.summary-top .eyebrow {
+    font-size: 8px;
+}
+.summary-number {
+    color: #aaa7bd;
+    font-size: 9px;
+    letter-spacing: 1.3px;
+}
+.summary-card h2 {
+    margin: 20px 0 4px;
+    color: #292835;
+    font-size: 22px;
+    letter-spacing: -0.85px;
+}
+.summary-intro {
+    margin: 0;
+    color: #92919d;
+    font-size: 10px;
+}
+.summary-event {
+    margin-top: 19px;
+    padding: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border: 1px solid #efedf4;
+    border-radius: 8px;
+    background: #fcfbfe;
+}
+.summary-event-icon {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    flex: 0 0 28px;
+    border-radius: 8px;
+    background: #eeecff;
+    color: #685cdc;
+}
+.summary-event > span:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.summary-event strong {
+    color: #43424e;
+    font-size: 10px;
+}
+.summary-event small {
+    color: #9594a0;
+    font-size: 8px;
+}
+.summary-lines {
+    min-height: 60px;
+    padding: 14px 0 10px;
+    border-bottom: 1px solid #f0eff3;
+}
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 9px;
+    color: #666572;
+    font-size: 10px;
+}
+.summary-line small {
+    margin-left: 3px;
+    color: #9998a3;
+}
+.summary-line strong {
+    color: #41404c;
+    font-size: 10px;
+    white-space: nowrap;
+}
+.summary-empty {
+    margin: 4px 0;
+    color: #aaa9b3;
+    font-size: 9px;
+    line-height: 1.5;
+}
+.summary-quantity {
+    padding: 13px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #777682;
+    font-size: 10px;
+}
+.summary-quantity strong {
+    color: #3b3a47;
+    font-size: 12px;
+}
+.summary-quantity strong small {
+    color: #aaa9b3;
+    font-size: 9px;
+    font-weight: 500;
+}
+.summary-total {
+    padding: 14px 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    border-top: 1px solid #efedf3;
+    color: #787784;
+    font-size: 10px;
+}
+.summary-total strong {
+    color: #252430;
+    font-size: 23px;
+    letter-spacing: -0.8px;
+}
+.form-error {
+    margin: 0 0 10px;
+    color: #c74e56;
+    font-size: 10px;
+}
+.checkout-button {
+    width: 100%;
+    min-height: 44px;
+}
+.summary-secure,
+.summary-timer {
+    margin-top: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #93929e;
+    font-size: 8px;
+}
+.summary-secure svg {
+    color: #458d72;
+}
+.summary-timer {
+    margin-top: 8px;
+    color: #aaa9b3;
+}
+

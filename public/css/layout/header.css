@@ -1,0 +1,194 @@
+.site-header {
+    height: 55px;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #eeeef2;
+    position: relative;
+    z-index: 10;
+}
+.header-inner {
+    height: 100%;
+    max-width: 1240px;
+    padding: 0 30px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.brand-lockup,
+.brand-name,
+.brand-symbol {
+    display: inline-flex;
+    align-items: center;
+}
+.brand-lockup {
+    padding: 0;
+    gap: 10px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+.brand-symbol {
+    width: 27px;
+    height: 27px;
+    border-radius: 9px;
+    background: #6658e8;
+    justify-content: center;
+    gap: 2px;
+    transform: rotate(-7deg);
+}
+.brand-symbol i {
+    width: 2px;
+    border-radius: 5px;
+    background: white;
+    display: block;
+    transform: rotate(7deg);
+}
+.brand-symbol i:nth-child(1) {
+    height: 8px;
+}
+.brand-symbol i:nth-child(2) {
+    height: 15px;
+}
+.brand-symbol i:nth-child(3) {
+    height: 10px;
+}
+.brand-name {
+    gap: 0;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -1.25px;
+}
+.brand-name > span,
+.footer-brand > strong > span {
+    color: #6b5ce7;
+}
+.brand-name sup {
+    font-size: 8px;
+    color: #9695a2;
+    align-self: flex-start;
+    margin: 3px 0 0 2px;
+    letter-spacing: 0;
+}
+.main-nav {
+    height: 100%;
+    margin-left: 82px;
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+.nav-item {
+    height: 100%;
+    position: relative;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: #777783;
+    font-size: 13px;
+    font-weight: 550;
+    cursor: pointer;
+    transition: color 0.15s ease;
+}
+.nav-item:hover,
+.nav-active {
+    color: #272535;
+}
+.nav-item {
+    display: inline-flex;
+    align-items: center;
+}
+.staff-header {
+    border-bottom: 1px solid #e3e1f5;
+}
+.staff-link {
+    color: #5b51d8;
+}
+.logout-form {
+    margin: 0;
+}
+.nav-active::after {
+    content: "";
+    height: 2px;
+    background: #6558e8;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 5px 5px 0 0;
+}
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+.user-profile {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: 9px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+.user-avatar {
+    display: inline-grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    flex: 0 0 35px;
+    border-radius: 12px;
+    background: #efedff;
+    color: #6659e5;
+    font-size: 11px;
+    font-weight: 750;
+}
+.user-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.user-copy strong {
+    font-size: 12px;
+    font-weight: 700;
+}
+.user-copy small {
+    color: #9594a1;
+    font-size: 10px;
+}
+.user-profile > svg {
+    color: #9897a1;
+    margin-left: 3px;
+}
+.logout-button {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #eae9ee;
+    border-radius: 10px;
+    background: white;
+    color: #7d7c89;
+    cursor: pointer;
+}
+.logout-button:hover {
+    color: #5e53d9;
+    border-color: #c7c3fc;
+}
+.login-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 38px;
+    padding: 0 14px;
+    border: 1px solid #e7e5f2;
+    border-radius: 10px;
+    background: white;
+    color: #5147ce;
+    font-weight: 650;
+    cursor: pointer;
+}
+.mobile-menu-button,
+.mobile-bottom-bar {
+    display: none;
+}
+

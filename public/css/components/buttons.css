@@ -1,0 +1,74 @@
+.button-primary,
+.button-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.15s ease,
+        transform 0.15s ease,
+        border-color 0.15s ease;
+}
+.button-primary {
+    color: #fff;
+    border: 1px solid #6558e7;
+    background: #6558e7;
+    box-shadow: 0 3px 8px rgba(84, 73, 208, 0.12);
+}
+.button-primary:hover:not(:disabled) {
+    background: #5548d5;
+    transform: translateY(-1px);
+}
+.button-primary:disabled {
+    color: #a6a5b0;
+    border-color: #e8e7eb;
+    background: #eeedf1;
+    box-shadow: none;
+}
+.button-outline {
+    color: #5f55cf;
+    border: 1px solid #e1def7;
+    background: #fff;
+}
+.button-outline:hover {
+    border-color: #bcb6f5;
+    background: #f8f7ff;
+}
+.button-small {
+    min-height: 33px;
+    padding: 0 11px;
+    font-size: 10px;
+}
+.empty-state {
+    min-height: 215px;
+    margin: 20px 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed #dedce8;
+    border-radius: 13px;
+    color: #888694;
+    text-align: center;
+}
+.empty-state > svg {
+    margin-bottom: 10px;
+    color: #7770c9;
+}
+.empty-state h3 {
+    margin: 0 0 5px;
+    color: #33313f;
+    font-size: 15px;
+}
+.empty-state p {
+    max-width: 355px;
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.6;
+}
