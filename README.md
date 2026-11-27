@@ -15,9 +15,9 @@ Aplikasi full-stack reservasi dan penjualan tiket konser menggunakan **Laravel 1
    DB_CONNECTION=pgsql
    DB_HOST=127.0.0.1
    DB_PORT=5432
-   DB_DATABASE=soundpass
+   DB_DATABASE=soundpass_db
    DB_USERNAME=postgres
-   DB_PASSWORD=postgres
+   DB_PASSWORD=12345678
 
    INTERNAL_API_URL=http://127.0.0.1:8011
    APP_FAKER_LOCALE=id_ID
